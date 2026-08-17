@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['crack', 'dent', 'missing-head', 'paint-off', 'scratch']
+
+roboflow:
+  workspace: as5670252-gmail-com
+  project: innovation-hangar-v2-dork1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/as5670252-gmail-com/innovation-hangar-v2-dork1/dataset/1
